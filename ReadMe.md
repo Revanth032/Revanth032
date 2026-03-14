@@ -1,5 +1,12 @@
-# 💫 About Me:
-I am a Software Engineer at LTIMindtree, <br>where I specialize in building robust and scalable applications using Java, Python, and JavaScript. <br>With a strong foundation in modern web technologies like React.js and Next.js, <br>I focus on creating seamless user experiences backed by efficient architecture. <br>Beyond full-stack development, I am deeply passionate about the AI/ML landscape and am a dedicated lifelong learner in the field. <br>My current focus is centered on Generative AI and architecting RAG (Retrieval-Augmented Generation) applications to bridge the gap between static data and intelligent, conversational interfaces.
+💻 Software Engineer @ LTIMindtree | Java • Python • JavaScript.
+
+⚛️ Frontend enthusiast specializing in React.js & Next.js.
+
+🤖 AI/ML Explorer: Currently diving deep into the world of Generative AI.
+
+🔍 Building and experimenting with RAG applications to make data smarter.
+
+🚀 Always learning, always building, and always looking for the next big challenge.
 
 
 ## 🌐 Socials:
